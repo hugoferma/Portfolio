@@ -105,7 +105,7 @@ a {
     color: var(--accent);
 }
 
-.nav__github {
+.nav__contacts {
     background: var(--accent);
     color: var(--background);
     padding: 10px 20px;
@@ -113,7 +113,7 @@ a {
     font-weight: 700;
 }
 
-.nav__github--mobile {
+.nav__contacts--mobile {
     display: none;
 }
 
@@ -219,6 +219,30 @@ a {
     border: 2px solid var(--accent);
 }
 
+.hero__github {
+    display: inline-flex;
+    align-items: center;
+    gap: .6rem;
+    margin-top: 1.8rem;
+    padding: .75rem 1.4rem;
+    border: 1px solid var(--accent);
+    border-radius: 999px;
+    color: var(--accent);
+    font-weight: 700;
+    font-size: .95rem;
+    transition: background .2s ease, color .2s ease, transform .2s ease;
+}
+
+.hero__github svg {
+    width: 20px;
+    height: 20px;
+}
+
+.hero__github:hover {
+    background: var(--accent);
+    color: var(--background);
+    transform: translateY(-2px);
+}
 @media (max-width: 760px) {
     .nav {
         position: relative;
@@ -250,11 +274,11 @@ a {
         margin-left: auto;
     }
 
-    .nav__github {
+    .nav__contacts {
         display: none;
     }
 
-    .nav__github--mobile {
+    .nav__contacts--mobile {
         display: block;
     }
 }
