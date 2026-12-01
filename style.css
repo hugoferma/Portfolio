@@ -43,6 +43,12 @@ a {
     text-decoration: none;
 }
 
+.icon {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+}
+
 .nav-wrap {
     position: sticky;
     top: 1rem;
@@ -282,8 +288,80 @@ a {
 
 .projects__grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr));
     gap: 1.5rem;
+}
+
+.projects__card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 22px;
+    box-shadow: var(--shadow);
+    padding: 1.5rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    transition: transform .25s ease, border-color .25s ease;
+}
+
+.projects__card:hover {
+    transform: translateY(-4px);
+    border-color: var(--accent);
+}
+
+.projects__card-img {
+    width: 100%;
+    object-fit: cover;
+    border-radius: 16px;
+    aspect-ratio: 16 / 9;
+    display: block;
+}
+
+.projects__card-title {
+    font-family: var(--font-display);
+    font-size: 1.4rem;
+    font-weight: 600;
+    line-height: 1.2;
+    color: var(--text-primary);
+}
+
+.projects__card-description {
+    color: var(--text-secondary);
+    font-size: .95rem;
+    line-height: 1.6;
+}
+
+.projects__card-skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .5rem;
+    list-style: none;
+}
+
+.projects__card-skills li {
+    background: color-mix(in srgb, var(--accent) 8%, transparent);
+    border: 1px solid color-mix(in srgb, var(--accent) 20%, transparent);
+    color: var(--accent);
+    padding: .35rem .85rem;
+    border-radius: 8px;
+    font-size: .9rem;
+    font-weight: 600;
+}
+
+.projects__card-actions {
+    display: flex;
+    align-items: center;
+    gap: 1rem;
+    margin-top: auto;
+}
+
+.projects__card-actions a {
+    display: inline-flex;
+    align-items: center;
+    gap: .2rem;
+    color: var(--accent);
+    font-weight: 700;
+    transition: color .2s ease, transform .2s ease;
 }
 
 @media (max-width: 760px) {
