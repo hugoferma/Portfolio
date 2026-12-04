@@ -368,10 +368,51 @@ a {
     padding: clamp(3rem, 8vw, 6.5rem) 24px;
 }
 
+.contacts__title {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: clamp(1.8rem, 4vw, 2.6rem);
+    line-height: 1.08;
+    letter-spacing: -.025em;
+    margin-bottom: .8rem;
+}
+
 .contacts__inner {
     max-width: 1120px;
     margin: 0 auto;
     text-align: center;
+    padding: 3rem;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: 28px;
+    box-shadow: var(--shadow);
+}
+
+.contacts__links {
+    display: flex;
+    justify-content: center;
+    gap: 1.5rem;
+    margin-top: 2rem;
+    flex-wrap: wrap;
+}
+
+.contacts__links li {
+    display: flex;
+    gap: 1.5rem;
+    list-style: none;
+}
+
+.contacts__links a {
+    display: inline-flex;
+    align-items: center;
+    font-size: .95rem;
+    gap: .6rem;
+    color: var(--text-primary);
+    font-weight: 700;
+}
+
+.contacts__links a:hover {
+    color: var(--accent);
 }
 
 @media (max-width: 760px) {
@@ -411,5 +452,18 @@ a {
 
     .nav__contacts--mobile {
         display: block;
+    }
+
+    .hero__inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+    }
+
+    .hero__eyebrow {
+    justify-content: center;
+    }
+
+    .hero__skills {
+        justify-content: center;
     }
 }
