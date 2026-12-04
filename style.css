@@ -364,6 +364,16 @@ a {
     transition: color .2s ease, transform .2s ease;
 }
 
+.contacts {
+    padding: clamp(3rem, 8vw, 6.5rem) 24px;
+}
+
+.contacts__inner {
+    max-width: 1120px;
+    margin: 0 auto;
+    text-align: center;
+}
+
 @media (max-width: 760px) {
     .nav {
         position: relative;
